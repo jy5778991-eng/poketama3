@@ -59,7 +59,7 @@
 .stock-lock-message{position:sticky;top:25vh; margin-top: min(30vh,220px);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:9px;text-align:center;padding:18px 24px;border-radius:12px;background:rgba(255,255,255,.85);color:#2c4138;border:1px solid rgba(56,105,82,.20);box-shadow:0 3px 12px #00000012;max-width:100%}
 .stock-lock-icon{font-size:36px;line-height:1.2}
 @keyframes eggGold{0%,100%{filter:drop-shadow(0 0 2px #e5ac25)}50%{filter:drop-shadow(0 0 7px #e5ac25)}}
-</style></head><body><main id="app"></main><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
+</style></head><body><main id="app"></main><footer style="max-width:600px;margin:0 auto;padding:12px 16px 20px;text-align:center;font-size:10px;line-height:1.6;color:#77817a">본 게임은 개인이 제작한 비공식 포켓몬 팬게임으로, 비영리 목적으로 운영됩니다. Pokémon 및 관련 캐릭터의 권리는 각 권리자에게 있으며, 본 게임은 공식 포켓몬 게임과 무관합니다.</footer><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script>
 'use strict';
 const KEY='poketama3-v01';let devMode=false,devDraft=null; const H=3600000, MAX=999999;const fmt=n=>Math.floor(n).toLocaleString('ko-KR');const clamp=(n,a,b)=>Math.max(a,Math.min(b,n));const esc=s=>String(s).replace(/[&<>"']/g,x=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[x]));
 // id, Korean name, type(s), six base stats, rarity, evolution id, evolution level
