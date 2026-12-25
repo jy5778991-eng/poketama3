@@ -38,6 +38,7 @@ BEGIN
       WHEN pet->>'id' IN ('174', '39', '40') THEN 174
       WHEN pet->>'id' IN ('131') THEN 131
       WHEN pet->>'id' IN ('58', '59') THEN 58
+      WHEN pet->>'id' IN ('179', '180', '181') THEN 179
       ELSE NULL
     END AS group_key
     FROM jsonb_array_elements(NEW.team) WITH ORDINALITY AS t(pet, ord)
